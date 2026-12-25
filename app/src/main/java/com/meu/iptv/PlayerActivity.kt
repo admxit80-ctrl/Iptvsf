@@ -48,9 +48,8 @@ class PlayerActivity : AppCompatActivity() {
         player.playWhenReady = true
 
         btnCast.setOnClickListener {
-            // Cast nativo: abre o seletor de dispositivos do Android
-            val intent = android.content.Intent(this, CastActivity::class.java)
-            startActivity(intent)
+            // Por enquanto só avisa. O Cast real vem depois.
+            android.widget.Toast.makeText(this, "Use o ícone de Cast do Android ou espelhamento de tela", android.widget.Toast.LENGTH_LONG).show()
         }
     }
 
